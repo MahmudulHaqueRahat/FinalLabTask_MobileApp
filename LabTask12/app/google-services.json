@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "194026273127",
+    "project_id": "labtask12-f7f57",
+    "storage_bucket": "labtask12-f7f57.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:194026273127:android:d6533545a25f8c8142d7c2",
+        "android_client_info": {
+          "package_name": "com.example.labtask12"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxtR5O7bE8-vfQMKom0isMvLEisDH0oBQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
